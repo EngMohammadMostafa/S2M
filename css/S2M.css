@@ -1,0 +1,27 @@
+:root {
+    --blue: #0A192F;
+    --dark-blue: #0A192F;
+    --gray: #ffffff;
+    --light-gray: #bfc8cc;
+    --neon-green: #bdcac3;
+    --white: #f4f4f4;
+    --transition: all 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: url("../html/foto_programing1.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
